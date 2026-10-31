@@ -1,7 +1,7 @@
 /* Self-hosted Font Awesome 6.6.0 + Academicons subsets.
  *
- * These pages use 10 glyphs between them — 6 in the markup and 4 injected by JS:
- * three by pdf-modal.js for the viewer toolbar, plus fa-check by script.js when the
+ * These pages use 12 glyphs between them — 9 in the markup and 3 injected by JS:
+ * two by pdf-modal.js for the viewer toolbar, plus fa-check by script.js when the
  * BibTeX copy button confirms. Shipping the full libraries cost two
  * render-blocking third-party stylesheets (109 KB) plus 341 KB of webfonts, and
  * a 1.2 MB fontawesome.all.min.js that duplicated the CSS it was loaded
@@ -18,7 +18,7 @@
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../webfonts/fa-solid-900.woff2?v=2026.10.30.1") format("woff2");
+  src: url("../webfonts/fa-solid-900.woff2?v=2026.10.31") format("woff2");
 }
 
 @font-face {
@@ -26,7 +26,7 @@
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../webfonts/fa-brands-400.woff2?v=2026.10.30.1") format("woff2");
+  src: url("../webfonts/fa-brands-400.woff2?v=2026.10.31") format("woff2");
 }
 
 @font-face {
@@ -34,7 +34,7 @@
   font-style: normal;
   font-weight: normal;
   font-display: block;
-  src: url("../webfonts/academicons.woff2?v=2026.10.30.1") format("woff2");
+  src: url("../webfonts/academicons.woff2?v=2026.10.31") format("woff2");
 }
 
 /* Shared glyph rendering. `fa` is included because the markup mixes the v4
@@ -80,10 +80,6 @@
   content: "\f1c1";
 }
 
-.fa-image::before {
-  content: "\f03e";
-}
-
 .fa-check::before {
   content: "\f00c";
 }
@@ -92,8 +88,8 @@
   content: "\f09b";
 }
 
-.fa-youtube::before {
-  content: "\f167";
+.fa-twitter::before {
+  content: "\f099";
 }
 
 .ai-arxiv::before {
