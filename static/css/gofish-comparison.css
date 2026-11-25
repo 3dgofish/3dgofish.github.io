@@ -520,3 +520,30 @@
     transform: none;
   }
 }
+
+/* Scene-rail scroll fades (classes set in gofish-comparison.js). A mask rather
+   than an overlay, so the fade works on both themes. */
+.fiord-scene-picker {
+  --fade-top: 0px;
+  --fade-bottom: 0px;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 var(--fade-top), #000 calc(100% - var(--fade-bottom)), transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0, #000 var(--fade-top), #000 calc(100% - var(--fade-bottom)), transparent 100%);
+}
+
+.fiord-scene-picker.fade-top {
+  --fade-top: 28px;
+}
+
+.fiord-scene-picker.fade-bottom {
+  --fade-bottom: 44px;
+}
+
+@media (max-width: 768px) {
+  .fiord-scene-picker.fade-top {
+    --fade-top: 16px;
+  }
+
+  .fiord-scene-picker.fade-bottom {
+    --fade-bottom: 26px;
+  }
+}

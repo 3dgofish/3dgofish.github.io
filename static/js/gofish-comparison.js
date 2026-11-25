@@ -273,7 +273,7 @@
                 gofishLogoReady = true;
                 paint();
             };
-            gofishLogo.src = "./static/images/gofish-logo.svg?v=2026.10.31";
+            gofishLogo.src = "./static/images/gofish-logo.svg?v=2026.11.24";
         }
         module.querySelectorAll("video[data-comparison-role]").forEach(function (video) {
             var role = video.dataset.comparisonRole;
@@ -1167,4 +1167,22 @@
         paint();
         if (!("IntersectionObserver" in window)) loadSelection("initial");
     }
+})();
+
+/* Soft fade at the scroll edges of the scene rails. A rail only fades where it
+   actually overflows: the bottom while more scenes lie below, the top once some
+   have scrolled out above. All seven FIORD scenes fit on desktop, so FIORD fades
+   only on phones; FullCircle's nine scroll everywhere. */
+(function () {
+    "use strict";
+    document.querySelectorAll(".fiord-scene-picker").forEach(function (list) {
+        function update() {
+            var max = list.scrollHeight - list.clientHeight;
+            list.classList.toggle("fade-bottom", max > 1 && list.scrollTop < max - 1);
+            list.classList.toggle("fade-top", list.scrollTop > 1);
+        }
+        list.addEventListener("scroll", update, { passive: true });
+        if ("ResizeObserver" in window) new ResizeObserver(update).observe(list);
+        update();
+    });
 })();
