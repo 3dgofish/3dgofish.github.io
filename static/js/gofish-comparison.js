@@ -273,7 +273,7 @@
                 gofishLogoReady = true;
                 paint();
             };
-            gofishLogo.src = "./static/images/gofish-logo.svg?v=2026.12.03.1";
+            gofishLogo.src = "./static/images/gofish-logo.svg?v=2026.12.03.2";
         }
         module.querySelectorAll("video[data-comparison-role]").forEach(function (video) {
             var role = video.dataset.comparisonRole;
