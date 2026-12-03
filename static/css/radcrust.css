@@ -1,0 +1,11 @@
+
+/* Baseline buttons at the body font size (GOFish's desktop size), on every screen width; rows wrap. */
+.rc-comparison-module .fiord-baseline-options button {
+    font-size: 1rem;
+    padding: 0.44rem 0.75rem;
+}
+
+.rc-comparison-module .fiord-baseline-row {
+    flex-wrap: wrap;
+    row-gap: 0.4rem;
+}
