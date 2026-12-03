@@ -14,7 +14,7 @@
         const loadViewer = function (initialButton) {
             if (initialButton) requestedButton = initialButton;
             if (!viewerPromise) {
-                viewerPromise = import('./ply-viewer-single.js?v=2026.11.24')
+                viewerPromise = import('./ply-viewer-single.js?v=2026.12.03')
                     .then(function (module) {
                         return module.initPlyViewer(requestedButton);
                     })
