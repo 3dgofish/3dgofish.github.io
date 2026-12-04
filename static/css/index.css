@@ -143,18 +143,19 @@ body {
   font-size: clamp(1.65rem, 5.2vw, 3rem);
 }
 
+/* Plain inline text so "GOFish:" shares the baseline of the rest of the title (an
+   inline-flex box takes its baseline from the logo instead). The logo alone is
+   lowered so its centre sits on the capitals' centre. */
 .publication-title-brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.18em;
   white-space: nowrap;
-  vertical-align: -0.16em;
 }
 
 .publication-title-logo {
+  display: inline-block;
   width: 1.16em;
   height: 1.16em;
-  flex: none;
+  margin-right: 0.18em;
+  vertical-align: -0.22em;
 }
 
 .title-phrase {
